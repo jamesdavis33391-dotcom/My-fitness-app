@@ -1,7 +1,7 @@
 {
-  "name": "My Fitness Training Dashboard",
+  "name": "My Fitness V4 — Power Rack Coach",
   "short_name": "My Fitness",
-  "description": "Personal strength, conditioning and workout tracker",
+  "description": "Personal barbell, power rack and conditioning workout tracker",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
