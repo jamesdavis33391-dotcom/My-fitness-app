@@ -1,25 +1,14 @@
 {
-  "name": "My Fitness \u2014 Training Dashboard",
+  "name": "My Fitness Training Dashboard",
   "short_name": "My Fitness",
-  "description": "Personal four-day strength and conditioning workout tracker.",
+  "description": "Personal strength, conditioning and workout tracker",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0d1516",
   "theme_color": "#101b1b",
-  "orientation": "portrait",
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
   ]
 }
